@@ -1,0 +1,14 @@
+# Real-Time Hand Gesture Virtual Drawing Interface
+# Requirements File
+# Python 3.8+ recommended
+
+# Core dependencies
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# Optional: For better performance
+opencv-contrib-python>=4.8.0
+
+# Note: If you encounter protobuf errors, install:
+# protobuf==3.20.3

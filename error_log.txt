@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\Mahanthesh V K\OneDrive\Desktop\REAL TIME HAND GESTURE\virtual_painter.py", line 517, in <module>
+    main()
+  File "C:\Users\Mahanthesh V K\OneDrive\Desktop\REAL TIME HAND GESTURE\virtual_painter.py", line 371, in main
+    img = detector.findHands(img, draw=show_landmarks, drawStyle='minimal')
+                                       ^^^^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'show_landmarks' where it is not associated with a value

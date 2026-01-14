@@ -1,0 +1,6 @@
+@echo off
+echo Setting environment variables...
+set PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python
+echo Starting Virtual Painter...
+python main.py
+pause

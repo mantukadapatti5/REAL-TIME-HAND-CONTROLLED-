@@ -1,0 +1,18 @@
+IMPORTANT: COMPATIBILITY MODE ACTIVE
+
+Your system is running Python 3.12, which currently has compatibility issues with the MediaPipe library used for hand tracking.
+To ensure the application runs ("Get the output"), we have switched to a standard Computer Vision fallback mode using Skin Color Detection.
+
+HOW TO USE IN THIS MODE:
+1. Ensure GOOD LIGHTING in your room.
+2. Use a CLEAN BACKGROUND (avoid walls that match your skin tone).
+3. GESTURES:
+   - DRAW: Show 1 Finger (Index). The purple dot will draw.
+   - SELECT/HOVER: Show 2 Fingers (Index + Middle / "V" sign). Move the cursor to the top header to pick colors.
+   - ERASE: Show Open Palm (All fingers). This activates the eraser.
+
+TROUBLESHOOTING:
+- If the cursor jitters or ignores your hand, adjust the lighting or move your hand closer/further.
+- If it draws when you mean to select, spread your two fingers wider (to ensure the camera sees the gap).
+
+This mode ensures you can "Get the Window Output" and use the Virtual Drawing interface today.
